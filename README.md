@@ -21,5 +21,5 @@ It consumes a Spring Boot REST API to display product data.
 Clone the repository:
 
 ```bash
-git clone <your-repository-link>
-cd frontend
+git clone <https://github.com/amine21-lang/interviewFront.git>
+cd interviewFront
